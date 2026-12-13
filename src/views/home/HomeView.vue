@@ -66,7 +66,7 @@ const educationnal_background = [
     id: "INSA",
     label: "INSA de Rennes",
     img: "/schools/insa_of_rennes.jpeg",
-    training_name: "Titre ingénieur - Spécialité Électronique - 2026 - 2029 (A venir)",
+    training_name: "Titre ingénieur - Spécialité Électronique - 2026 - 2029",
     training_description: "Électronique - Systèmes Embarqués et Télécommunications (E-SET) en apprentissage.",
   },
 ];
@@ -83,7 +83,7 @@ const experiences = [
     title: "Membre du Bureau Des Étudiants - Président",
     company_name: "IUT de Rennes (35)",
     company_logo: "/companies/iut_of_rennes_logo.png",
-    duration: "Sept 2024 - Aujourd'hui",
+    duration: "Sept 2024 - Août 2026",
     experience_decription: "Organisation d’événements étudiants (soirées, intégration, tournois, ...), gestion et travail en équipe.",
   },
   {
@@ -187,7 +187,7 @@ onMounted(async () => {
           <span
             class="block mt-4 text-xl tracking-tighter text-pretty sm:text-2xl md:text-2xl/none"
           >
-            Etudiant passionné en BUT GEII
+            Etudiant ingénieur passionné à l'INSA de Rennes
           </span>
         </BlurReveal>
         <div class="flex flex-col sm:flex-row mt-10 md:mt-15 gap-4 md:gap-8 w-full sm:w-auto">
