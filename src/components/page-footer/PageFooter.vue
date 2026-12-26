@@ -5,6 +5,7 @@ import Github from "@/components/icons/Github.vue";
 import Linkedin from "@/components/icons/Linkedin.vue";
 import Youtube from "@/components/icons/Youtube.vue";
 import { Mail } from "@lucide/vue";
+import UnderlineText from "../ui/underline-text/UnderlineText.vue";
 </script>
 
 <template>
@@ -20,9 +21,11 @@ import { Mail } from "@lucide/vue";
         </h1>
 
         <a
-          href="mailto:ecoquelle06@gmail.com"
+          href="mailto:enzo.coquelle06@gmail.com"
           class="scroll-m-20 text-lg sm:text-xl md:text-2xl break-all sm:break-normal px-2 tracking-tight text-balance mb-5 text-shadow-xl text-center text-shadow-xl underline my-2 hover:text-white/80 hover:scale-110 hover:font-bold hover:tracking-wide hover:px-2 active:scale-105 animate-all duration-200"
-          >enzo.coquelle06@gmail.com</a
+          ><UnderlineText variant="goes-out-comes-in" direction="right"
+            >enzo.coquelle06@gmail.com</UnderlineText
+          ></a
         >
 
         <div class="flex justify-center items-center gap-6 w-full">
@@ -48,7 +51,7 @@ import { Mail } from "@lucide/vue";
               class="fill-white w-14 md:w-16 hover:fill-white/80 animate-all duration-200"
           /></a>
           <a
-            href="mailto:ecoquelle06@gmail.com"
+            href="mailto:enzo.coquelle06@gmail.com"
             target="_blank"
             class="hover:scale-110 active:scale-105 hover:px-2 mx-1 pl-1 animate-all duration-200"
             ><Mail
