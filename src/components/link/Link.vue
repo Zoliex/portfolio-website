@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { RouterLink } from "vue-router";
-import { UnderlineText } from "../ui/underline-text";
 
 withDefaults(
   defineProps<{
